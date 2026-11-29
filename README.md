@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/contributions.svg?v=78d330fd" alt="Contribution graph" width="100%">
+  <img src="assets/contributions.svg?v=d24f2eaf" alt="Contribution graph" width="100%">
 </p>
 
 <p align="center">
@@ -26,24 +26,24 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/soullessness1611?tab=repositories"><img src="assets/projects.svg?v=b50346b5" alt="Latest projects" width="100%"></a>
+  <a href="https://github.com/soullessness1611?tab=repositories"><img src="assets/projects.svg?v=aa126bd8" alt="Latest projects" width="100%"></a>
 </p>
 
 <p align="center">
-  <img src="assets/waka-overview.svg?v=ac00c49c" alt="WakaTime coding time" width="100%">
+  <img src="assets/waka-overview.svg?v=bc1125ee" alt="WakaTime coding time" width="100%">
 </p>
 
 <p align="center">
-  <img src="assets/waka-ai.svg?v=29474067" alt="AI coding" width="100%">
+  <img src="assets/waka-ai.svg?v=a4ef0277" alt="AI coding" width="100%">
 </p>
 
 <p align="center">
-  <img src="assets/waka-projects.svg?v=d4842db5" alt="WakaTime projects" width="49%">
-  <img src="assets/waka-tools.svg?v=41c089c0" alt="Editors and tools" width="49%">
+  <img src="assets/waka-projects.svg?v=48d611d9" alt="WakaTime projects" width="49%">
+  <img src="assets/waka-tools.svg?v=14592db1" alt="Editors and tools" width="49%">
 </p>
 
 <p align="center">
-  <img src="assets/waka-rhythm.svg?v=3619c758" alt="Coding rhythm" width="100%">
+  <img src="assets/waka-rhythm.svg?v=4191bfbf" alt="Coding rhythm" width="100%">
 </p>
 <!-- PROFILE:END -->
 
