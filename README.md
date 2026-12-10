@@ -5,7 +5,7 @@
 
 <p align="center">
   <img src="assets/stats.svg?v=00fade7b" alt="GitHub stats" width="49%">
-  <img src="assets/streak.svg?v=1189906a" alt="Contribution streak" width="49%">
+  <img src="assets/streak.svg?v=8d7723b7" alt="Contribution streak" width="49%">
 </p>
 
 <p align="center">
@@ -14,11 +14,11 @@
 </p>
 
 <p align="center">
-  <img src="assets/contributions.svg?v=7af68f81" alt="Contribution graph" width="100%">
+  <img src="assets/contributions.svg?v=525fbef7" alt="Contribution graph" width="100%">
 </p>
 
 <p align="center">
-  <img src="assets/activity.svg?v=61d25118" alt="Commit activity" width="100%">
+  <img src="assets/activity.svg?v=e5918dc9" alt="Commit activity" width="100%">
 </p>
 
 <p align="center">
@@ -30,20 +30,20 @@
 </p>
 
 <p align="center">
-  <img src="assets/waka-overview.svg?v=d5133c1d" alt="WakaTime coding time" width="100%">
+  <img src="assets/waka-overview.svg?v=78e688cc" alt="WakaTime coding time" width="100%">
 </p>
 
 <p align="center">
-  <img src="assets/waka-ai.svg?v=0e5e8aad" alt="AI coding" width="100%">
+  <img src="assets/waka-ai.svg?v=7709ca6e" alt="AI coding" width="100%">
 </p>
 
 <p align="center">
-  <img src="assets/waka-projects.svg?v=f2cfde42" alt="WakaTime projects" width="49%">
-  <img src="assets/waka-tools.svg?v=426f5b23" alt="Editors and tools" width="49%">
+  <img src="assets/waka-projects.svg?v=4f44a666" alt="WakaTime projects" width="49%">
+  <img src="assets/waka-tools.svg?v=b7f7b395" alt="Editors and tools" width="49%">
 </p>
 
 <p align="center">
-  <img src="assets/waka-rhythm.svg?v=2732b4f7" alt="Coding rhythm" width="100%">
+  <img src="assets/waka-rhythm.svg?v=1cfdb331" alt="Coding rhythm" width="100%">
 </p>
 <!-- PROFILE:END -->
 
