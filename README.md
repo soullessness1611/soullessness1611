@@ -5,7 +5,7 @@
 
 <p align="center">
   <img src="assets/stats.svg?v=92072e64" alt="GitHub stats" width="49%">
-  <img src="assets/streak.svg?v=8d7723b7" alt="Contribution streak" width="49%">
+  <img src="assets/streak.svg?v=48cd6fd7" alt="Contribution streak" width="49%">
 </p>
 
 <p align="center">
@@ -14,11 +14,11 @@
 </p>
 
 <p align="center">
-  <img src="assets/contributions.svg?v=41488661" alt="Contribution graph" width="100%">
+  <img src="assets/contributions.svg?v=0be381d1" alt="Contribution graph" width="100%">
 </p>
 
 <p align="center">
-  <img src="assets/activity.svg?v=bb69cc1c" alt="Commit activity" width="100%">
+  <img src="assets/activity.svg?v=2119b51f" alt="Commit activity" width="100%">
 </p>
 
 <p align="center">
@@ -26,24 +26,24 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/soullessness1611?tab=repositories"><img src="assets/projects.svg?v=6c93890e" alt="Latest projects" width="100%"></a>
+  <a href="https://github.com/soullessness1611?tab=repositories"><img src="assets/projects.svg?v=5ac9dc64" alt="Latest projects" width="100%"></a>
 </p>
 
 <p align="center">
-  <img src="assets/waka-overview.svg?v=2a290e40" alt="WakaTime coding time" width="100%">
+  <img src="assets/waka-overview.svg?v=ace57ce4" alt="WakaTime coding time" width="100%">
 </p>
 
 <p align="center">
-  <img src="assets/waka-ai.svg?v=c9c3b01b" alt="AI coding" width="100%">
+  <img src="assets/waka-ai.svg?v=aecd5e35" alt="AI coding" width="100%">
 </p>
 
 <p align="center">
-  <img src="assets/waka-projects.svg?v=9ba34c1d" alt="WakaTime projects" width="49%">
-  <img src="assets/waka-tools.svg?v=c7512627" alt="Editors and tools" width="49%">
+  <img src="assets/waka-projects.svg?v=be431120" alt="WakaTime projects" width="49%">
+  <img src="assets/waka-tools.svg?v=d5c18c23" alt="Editors and tools" width="49%">
 </p>
 
 <p align="center">
-  <img src="assets/waka-rhythm.svg?v=f23293ec" alt="Coding rhythm" width="100%">
+  <img src="assets/waka-rhythm.svg?v=2c4a3e88" alt="Coding rhythm" width="100%">
 </p>
 <!-- PROFILE:END -->
 
