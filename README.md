@@ -4,8 +4,8 @@
 </p>
 
 <p align="center">
-  <img src="assets/stats.svg?v=92072e64" alt="GitHub stats" width="49%">
-  <img src="assets/streak.svg?v=0f5e94cc" alt="Contribution streak" width="49%">
+  <img src="assets/stats.svg?v=327031e8" alt="GitHub stats" width="49%">
+  <img src="assets/streak.svg?v=f695927e" alt="Contribution streak" width="49%">
 </p>
 
 <p align="center">
@@ -14,11 +14,11 @@
 </p>
 
 <p align="center">
-  <img src="assets/contributions.svg?v=33c023a3" alt="Contribution graph" width="100%">
+  <img src="assets/contributions.svg?v=a22f5ec1" alt="Contribution graph" width="100%">
 </p>
 
 <p align="center">
-  <img src="assets/activity.svg?v=5f15efb0" alt="Commit activity" width="100%">
+  <img src="assets/activity.svg?v=86888c7e" alt="Commit activity" width="100%">
 </p>
 
 <p align="center">
@@ -26,24 +26,24 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/soullessness1611?tab=repositories"><img src="assets/projects.svg?v=a503ba92" alt="Latest projects" width="100%"></a>
+  <a href="https://github.com/soullessness1611?tab=repositories"><img src="assets/projects.svg?v=54ff47d2" alt="Latest projects" width="100%"></a>
 </p>
 
 <p align="center">
-  <img src="assets/waka-overview.svg?v=3fc07afd" alt="WakaTime coding time" width="100%">
+  <img src="assets/waka-overview.svg?v=627974ea" alt="WakaTime coding time" width="100%">
 </p>
 
 <p align="center">
-  <img src="assets/waka-ai.svg?v=6910e164" alt="AI coding" width="100%">
+  <img src="assets/waka-ai.svg?v=ac334cf0" alt="AI coding" width="100%">
 </p>
 
 <p align="center">
-  <img src="assets/waka-projects.svg?v=e133e8fd" alt="WakaTime projects" width="49%">
-  <img src="assets/waka-tools.svg?v=c4380708" alt="Editors and tools" width="49%">
+  <img src="assets/waka-projects.svg?v=434e6bea" alt="WakaTime projects" width="49%">
+  <img src="assets/waka-tools.svg?v=833367d2" alt="Editors and tools" width="49%">
 </p>
 
 <p align="center">
-  <img src="assets/waka-rhythm.svg?v=c728382f" alt="Coding rhythm" width="100%">
+  <img src="assets/waka-rhythm.svg?v=cd604e93" alt="Coding rhythm" width="100%">
 </p>
 <!-- PROFILE:END -->
 
