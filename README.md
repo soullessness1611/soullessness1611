@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/contributions.svg?v=44939ea0" alt="Contribution graph" width="100%">
+  <img src="assets/contributions.svg?v=111bb14c" alt="Contribution graph" width="100%">
 </p>
 
 <p align="center">
@@ -26,7 +26,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/soullessness1611?tab=repositories"><img src="assets/projects.svg?v=62783751" alt="Latest projects" width="100%"></a>
+  <a href="https://github.com/soullessness1611?tab=repositories"><img src="assets/projects.svg?v=5ac9dc64" alt="Latest projects" width="100%"></a>
 </p>
 
 <p align="center">
@@ -43,7 +43,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/waka-rhythm.svg?v=88dec27f" alt="Coding rhythm" width="100%">
+  <img src="assets/waka-rhythm.svg?v=b4aba14a" alt="Coding rhythm" width="100%">
 </p>
 <!-- PROFILE:END -->
 
