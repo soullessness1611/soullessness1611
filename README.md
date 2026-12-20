@@ -30,16 +30,16 @@
 </p>
 
 <p align="center">
-  <img src="assets/waka-overview.svg?v=cd63da33" alt="WakaTime coding time" width="100%">
+  <img src="assets/waka-overview.svg?v=29290a52" alt="WakaTime coding time" width="100%">
 </p>
 
 <p align="center">
-  <img src="assets/waka-ai.svg?v=0256cfed" alt="AI coding" width="100%">
+  <img src="assets/waka-ai.svg?v=bcb1236a" alt="AI coding" width="100%">
 </p>
 
 <p align="center">
-  <img src="assets/waka-projects.svg?v=cb247ab1" alt="WakaTime projects" width="49%">
-  <img src="assets/waka-tools.svg?v=e0abb82f" alt="Editors and tools" width="49%">
+  <img src="assets/waka-projects.svg?v=4f12cf94" alt="WakaTime projects" width="49%">
+  <img src="assets/waka-tools.svg?v=40eb4568" alt="Editors and tools" width="49%">
 </p>
 
 <p align="center">
