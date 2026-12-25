@@ -10,7 +10,7 @@
 
 <p align="center">
   <img src="assets/languages.svg?v=993b85df" alt="Top languages" width="49%">
-  <img src="assets/repos.svg?v=c8455942" alt="Repositories and stars" width="49%">
+  <img src="assets/repos.svg?v=15d9506e" alt="Repositories and stars" width="49%">
 </p>
 
 <p align="center">
@@ -26,11 +26,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/soullessness1611?tab=repositories"><img src="assets/projects.svg?v=ac3097b0" alt="Latest projects" width="100%"></a>
+  <a href="https://github.com/soullessness1611?tab=repositories"><img src="assets/projects.svg?v=62783751" alt="Latest projects" width="100%"></a>
 </p>
 
 <p align="center">
-  <img src="assets/waka-overview.svg?v=4c55ac42" alt="WakaTime coding time" width="100%">
+  <img src="assets/waka-overview.svg?v=9dac02d9" alt="WakaTime coding time" width="100%">
 </p>
 
 <p align="center">
@@ -43,7 +43,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/waka-rhythm.svg?v=a2fb9a1d" alt="Coding rhythm" width="100%">
+  <img src="assets/waka-rhythm.svg?v=9c86b042" alt="Coding rhythm" width="100%">
 </p>
 <!-- PROFILE:END -->
 
