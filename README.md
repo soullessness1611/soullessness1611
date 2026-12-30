@@ -26,11 +26,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/soullessness1611?tab=repositories"><img src="assets/projects.svg?v=378eb38e" alt="Latest projects" width="100%"></a>
+  <a href="https://github.com/soullessness1611?tab=repositories"><img src="assets/projects.svg?v=517f00a5" alt="Latest projects" width="100%"></a>
 </p>
 
 <p align="center">
-  <img src="assets/waka-overview.svg?v=aacba603" alt="WakaTime coding time" width="100%">
+  <img src="assets/waka-overview.svg?v=3effe074" alt="WakaTime coding time" width="100%">
 </p>
 
 <p align="center">
@@ -38,8 +38,8 @@
 </p>
 
 <p align="center">
-  <img src="assets/waka-projects.svg?v=4b45b7c9" alt="WakaTime projects" width="49%">
-  <img src="assets/waka-tools.svg?v=f67c16bc" alt="Editors and tools" width="49%">
+  <img src="assets/waka-projects.svg?v=d7142112" alt="WakaTime projects" width="49%">
+  <img src="assets/waka-tools.svg?v=83f79065" alt="Editors and tools" width="49%">
 </p>
 
 <p align="center">
