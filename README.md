@@ -4,21 +4,21 @@
 </p>
 
 <p align="center">
-  <img src="assets/stats.svg?v=327031e8" alt="GitHub stats" width="49%">
+  <img src="assets/stats.svg?v=a1e6b10d" alt="GitHub stats" width="49%">
   <img src="assets/streak.svg?v=0f5e94cc" alt="Contribution streak" width="49%">
 </p>
 
 <p align="center">
   <img src="assets/languages.svg?v=993b85df" alt="Top languages" width="49%">
-  <img src="assets/repos.svg?v=c8455942" alt="Repositories and stars" width="49%">
+  <img src="assets/repos.svg?v=15d9506e" alt="Repositories and stars" width="49%">
 </p>
 
 <p align="center">
-  <img src="assets/contributions.svg?v=2b647e54" alt="Contribution graph" width="100%">
+  <img src="assets/contributions.svg?v=e1c5a744" alt="Contribution graph" width="100%">
 </p>
 
 <p align="center">
-  <img src="assets/activity.svg?v=3b83493d" alt="Commit activity" width="100%">
+  <img src="assets/activity.svg?v=5f45e8b3" alt="Commit activity" width="100%">
 </p>
 
 <p align="center">
@@ -26,7 +26,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/soullessness1611?tab=repositories"><img src="assets/projects.svg?v=9894c0ff" alt="Latest projects" width="100%"></a>
+  <a href="https://github.com/soullessness1611?tab=repositories"><img src="assets/projects.svg?v=378eb38e" alt="Latest projects" width="100%"></a>
 </p>
 
 <p align="center">
@@ -43,7 +43,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/waka-rhythm.svg?v=06a38500" alt="Coding rhythm" width="100%">
+  <img src="assets/waka-rhythm.svg?v=9c55104e" alt="Coding rhythm" width="100%">
 </p>
 <!-- PROFILE:END -->
 
